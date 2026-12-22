@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.2](https://github.com/open-meteo/open-meteo/compare/1.10.1...1.10.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* Fix ubuntu dpkg build and enable noble APT repo ([#2488](https://github.com/open-meteo/open-meteo/issues/2488)) ([3a46a03](https://github.com/open-meteo/open-meteo/commit/3a46a0361c4ff583866a9955832ee2f962e798ab))
+
 ## [1.10.1](https://github.com/open-meteo/open-meteo/compare/1.10.0...1.10.1) (2026-12-22)
 
 
